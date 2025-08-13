@@ -1,0 +1,5 @@
+# Ignore binaries
+*.exe
+*.dll
+*.pdb
+*.zip
