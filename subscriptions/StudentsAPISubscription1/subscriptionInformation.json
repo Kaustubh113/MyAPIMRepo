@@ -1,0 +1,8 @@
+{
+  "properties": {
+    "displayName": "StudentsAPISubscription1",
+    "scope": "/subscriptions/d9a900c9-75ce-4feb-8488-e1180f6ec913/resourceGroups/RG-TKE-TEMP1/providers/Microsoft.ApiManagement/service/apim-tke-temp1/apis/students",
+    "allowTracing": false,
+    "state": "active"
+  }
+}
